@@ -30,6 +30,30 @@
 
 ## 🚀 Featured Projects
 
+### 🚆 Railway Reservation Management System
+
+- Web app for managing railway ticket reservations.
+- Includes user registration, train search, ticket booking, a user dashboard and an admin panel.
+
+**Technologies:**
+`HTML` `CSS` `JavaScript`
+
+🔗 [View Repository](https://github.com/vaishnavithaware719/Railway-app)
+
+---
+
+### 🎙️ Mobile Software Project (LLM App)
+
+- LLM-powered app that accepts both typed and voice input.
+- Writes out the content based on what the user types or says.
+
+**Technologies:**
+`Python` `React` `JavaScript` `CSS` `LLM`
+
+🔗 [View Repository](https://github.com/vaishnavithaware719/mobile-software-project)
+
+---
+
 ### 🚗 Self-Driving Car
 
 - AI-based autonomous driving simulation developed using the **Udacity Self-Driving Car Simulator**.
