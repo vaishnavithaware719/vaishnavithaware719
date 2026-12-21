@@ -39,7 +39,7 @@
 **Technologies:**  
 `Python` `TensorFlow` `Keras` `OpenCV` `Deep Learning`
 
-🔗 [View Repository](https://github.com/vaishnavithaware24-ctrl/Self-driving-car)
+🔗 [View Repository](https://github.com/vaishnavithaware719/Self-driving-car.git)
 
 ---
 
